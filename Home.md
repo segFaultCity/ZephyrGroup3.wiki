@@ -132,7 +132,7 @@ Create a Zephyr virtual environment. (Some of the downloads you will need may no
 			- A modal form should pop up after this option is selected.
 			- The user should be presented with the following questions:
 				- How long do you need to prepare for the infants routine?
-				- If a nap time is set, what song would you like to play? (Provide an upload for a song or and a list of built in grooooooovy tunes)
+				- If a nap time is set, what song would you like to play? (Provide an upload for a song and a list of built in grooooooovy tunes)
 				- The above song will play if set when a routine type is "Nap Time"
 				
 
@@ -261,8 +261,8 @@ Create a Zephyr virtual environment. (Some of the downloads you will need may no
 	- PHP (Maybe): Christian Caldwell & Ben Blanquart.
 	
 3. Data handling and possible Database use:
-	- Local Storage: The data a user inputs through the html form can be saved locally by a browsers local storgae. With local storage, we can save and reuse user data without the use of a database. (Christian Caldwell has experience using local storgae)
-	- If not by local storgae: A database can be created by all three members of group 3. By SQL, we can dynamically populate a database with user daved data and reuse that for future use. PHP may be needed for this; in this case, both Christian Caldwell and Ben Blanquart have PHP experience and can use this to send/pull data from the database.
+	- Local Storage: The data a user inputs through the html form can be saved locally by a browsers local storage. With local storage, we can save and reuse user data without the use of a database. (Christian Caldwell has experience using local storgae)
+	- If not by local storgae: A database can be created by all three members of group 3. By SQL, we can dynamically populate a database with user saved data and reuse that for future use. PHP may be needed for this; in this case, both Christian Caldwell and Ben Blanquart have PHP experience and can use this to send/pull data from the database.
 	
 4. Team skill gaps:
 	- Our team lacks the general knowledge of running and constructing Zephyr projects.
