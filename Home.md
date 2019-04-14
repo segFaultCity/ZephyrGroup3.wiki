@@ -200,6 +200,18 @@ Create a Zephyr virtual environment. (Some of the downloads you will need may no
 	}			
 	```
 
+4. Sound Alarm Function (Used for all Use Cases. Worked through by zephyr):
+
+       ```
+       function soundAlarm(){
+               
+               //read from written C file.
+               //grab alarm and set that time as reminder needed
+               //sound alarm when time is reached
+
+       }
+       ```
+
 
 ### Controller Files (API or other)
 
