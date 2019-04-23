@@ -74,7 +74,7 @@ Create a Zephyr virtual environment. (Some of the downloads you will need may no
 
 #Result:
 
-![hello](https://github.com/segFaultCity/ZephyrGroup3/blob/images/master/hello.png)
+![hello](https://github.com/segFaultCity/ZephyrGroup3/blob/master/images/hello.png)
 
 ## Functional Requirements
 
