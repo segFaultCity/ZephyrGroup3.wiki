@@ -42,4 +42,4 @@ Run GET request and receive alarm times through zephyr on your environment by fo
 
 # Checkout the Code Doc:
 
-[Code](https://github.com/segFaultCity/ZephyrGroup3/blob/master/markdownFiles/code.md)
+[Code](https://github.com/segFaultCity/ZephyrGroup3/wiki/Sprint-2-Code)
