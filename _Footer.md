@@ -1,1 +1,1 @@
-![ZephyrImage](https://github.com/segFaultCity/ZephyrGroup3/blob/master/Zephyr-logo.png)
+![ZephyrImage](https://github.com/segFaultCity/ZephyrGroup3/blob/master/images/Zephyr-logo.png)
