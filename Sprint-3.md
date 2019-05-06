@@ -64,3 +64,6 @@ CREATE TABLE IF NOT EXISTS infant_routines (
 # Zephyr Final Target System
 
 [Finalized Target System](https://github.com/segFaultCity/ZephyrGroup3/blob/master/markdownFiles/final-target-system.md)
+
+#Photos of Working System
+![RunnningSprint3](https://github.com/segFaultCity/ZephyrGroup3/blob/master/images/zephyrGroup3Screenshot1.jpg)
